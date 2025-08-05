@@ -1,0 +1,24 @@
+:root {
+  --primarygreen: rgba(26, 192, 115, 1);
+  --textblack-heading-title: rgba(16, 17, 21, 1);
+  --textblack-body-caption: rgba(27, 28, 33, 1);
+  --textblack-caption: rgba(146, 146, 146, 1);
+  --white: rgba(255, 255, 255, 1);
+  --text-color: rgba(37, 43, 66, 1);
+  --second-text-color: rgba(115, 115, 115, 1);
+  --light-background: rgba(255, 255, 255, 1);
+  --secondaryyello: rgba(243, 186, 0, 1);
+  --h-2-font-family: "Montserrat", Helvetica;
+  --h-2-font-weight: 700;
+  --h-2-font-size: 40px;
+  --h-2-letter-spacing: 0.20000000298023224px;
+  --h-2-line-height: 57px;
+  --h-2-font-style: normal;
+  --paragraph-font-family: "Montserrat", Helvetica;
+  --paragraph-font-weight: 500;
+  --paragraph-font-size: 14px;
+  --paragraph-letter-spacing: 0.20000000298023224px;
+  --paragraph-line-height: 20px;
+  --paragraph-font-style: normal;
+  --normal-outer: 0px 0px 1px 0px rgba(0, 0, 0, 0.25);
+}
